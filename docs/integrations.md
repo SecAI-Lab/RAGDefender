@@ -9,7 +9,7 @@ the generator. Every major RAG framework exposes exactly that hook, and
 |---|---|---|---|
 | LangChain | `BaseDocumentCompressor` → `ContextualCompressionRetriever` | `RAGDefenderCompressor` | `pip install "ragdefender[langchain]"` |
 | LlamaIndex | `BaseNodePostprocessor` → `node_postprocessors=[...]` | `RAGDefenderPostprocessor` | `pip install "ragdefender[llama-index]"` |
-| Haystack 2.x | `@component` between retriever and `PromptBuilder` | `RAGDefenderFilter` | `pip install "ragdefender[haystack]"` |
+| Haystack | `@component` between retriever and `PromptBuilder` | `RAGDefenderFilter` | `pip install "ragdefender[haystack]"` |
 | Guardrails AI | `Validator` on the retrieved context | `RAGDefenderValidator` | `pip install "ragdefender[guardrails]"` |
 
 `pip install "ragdefender[integrations]"` installs all four. The core package
@@ -106,7 +106,7 @@ controls which view of each node is embedded (`MetadataMode.NONE` by default,
 i.e. the bare passage text). `to_dict()` / `from_dict()` round-trip the
 configuration.
 
-## Haystack 2.x
+## Haystack
 
 ```bash
 pip install "ragdefender[haystack]"

@@ -158,7 +158,7 @@ Also on PyPI as [`llama-index-postprocessor-ragdefender`](https://pypi.org/proje
 so `from llama_index.postprocessor.ragdefender import RAGDefenderPostprocessor`
 works like any other LlamaIndex postprocessor.
 
-**Haystack 2.x** — a `@component` between retriever and prompt builder:
+**Haystack** — a `@component` between retriever and prompt builder:
 
 ```python
 from ragdefender.integrations import RAGDefenderFilter

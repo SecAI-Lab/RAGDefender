@@ -1,4 +1,4 @@
-"""RAGDefender inside a Haystack 2.x pipeline, between retriever and prompt builder.
+"""RAGDefender inside a Haystack pipeline, between retriever and prompt builder.
 
     pip install "ragdefender[haystack]"
 

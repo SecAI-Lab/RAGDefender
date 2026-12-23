@@ -1,4 +1,4 @@
-"""Haystack 2.x adapter — :class:`RAGDefenderFilter` is a ``@component``.
+"""Haystack adapter — :class:`RAGDefenderFilter` is a ``@component``.
 
 It takes ``documents`` and ``query`` and emits the surviving ``documents`` (plus
 ``removed_documents`` for logging/auditing), so it slots between the retriever
